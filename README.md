@@ -1,7 +1,7 @@
 # Irish Property Market SQL Analysis
 
 **Author:** Akshaya Ramprasad  
-**Dataset:** Irish Property Price Register (PPR) — 600,000+ real residential property transactions across Ireland from 2010 to present  
+**Dataset:** Irish Property Price Register (PPR) — 700,000+ real residential property transactions across Ireland from 2010 to present  
 **Source:** [propertypriceregister.ie](https://www.propertypriceregister.ie)  
 **Tools:** SQL (SQLite / PostgreSQL compatible), Python (data prep)
 
